@@ -1,0 +1,209 @@
+/*
+Template Name: Carpo Handel
+File: Layout CSS
+Author: TemplatesOnWeb
+Author URI: https://www.templateonweb.com/
+Licence: <a href="https://www.templateonweb.com/license">Website Template Licence</a>
+*/
+
+/*********************about****************/
+.about_pg1{
+border-bottom:2px solid #28406D; 
+ }
+.about_pg2il span {
+width: 70px;
+height: 70px;
+line-height: 70px;
+transition: 0.3s;
+}
+.about_pg4iri1{
+ padding-top:22%;
+ }
+.about_pg2il:hover span{
+background:#28406D!important;
+color:#fff!important;
+transition: 0.3s; 
+ }
+.about_pg4il .nav-tabs .nav-link {
+border: none;
+color: #000!important;
+background: none;
+transition: 0.3s;
+border-bottom: 2px solid transparent;
+}
+.about_pg4il .nav-tabs .nav-link.active {
+background: none;
+color: #28406D!important;
+border-bottom: 2px solid #28406D;
+font-weight:bold;
+}
+.about_pg4il .nav-tabs .nav-link:hover {
+background: none;
+color: #28406D!important;
+border-bottom: 2px solid transparent;
+}
+.about_pg4il .nav-tabs {
+border-bottom: 1px solid #e1dfdf!important;
+}
+
+.spec_1lil span{
+width:45px;
+height:45px;
+line-height:45px;
+transition: 0.3s; 
+ }
+.spec_1li:hover span{
+background:#28406D!important;
+color:#fff!important;
+ }
+ 
+.serv_pg4il ul li i {
+background: #e1e1e1;
+display: inline-block;
+width: 25px;
+height: 25px;
+line-height: 25px;
+text-align: center;
+font-size: 10px;
+}
+/*********************about_end****************/
+
+
+@media screen and (max-width : 767px){
+.about_pg1il{
+text-align:center;
+margin:15px; 
+ }
+.about_pg1il p{
+text-align:left;
+ }
+.about_pg1{
+padding:15px!important; 
+ }
+.about_pg2il{
+margin-top:8px;
+margin-bottom:8px; 
+ }
+.about_pg3 h4{
+text-align:center; 
+ }
+.home_ir{
+margin-top:15px; 
+ }
+.about_pg4ir{
+text-align:center;
+margin-top:15px;
+ }
+.about_pg4ir p{
+text-align:left;
+ }
+.about_pg4iri1 {
+padding-top: 16%;
+}
+.career_pg1 h4{
+text-align:center; 
+ }
+.profile_i1l{
+margin-top:8px;
+margin-bottom:8px; 
+ }
+.career_pg2 h4{
+text-align:center; 
+ }
+.serv_pg1il{
+text-align:center;
+padding-top:0!important; 
+ }
+.serv_pg1ir{
+text-align:center!important;
+margin-top:15px!important; 
+ }
+.career_dt1 h4{
+text-align:center;  
+ }
+.career_dt1il h5{
+text-align:center; 
+ }
+.career_dt1ir{
+margin-top:15px; 
+ }
+.career_dt2il h4{
+text-align:center;  
+ }
+.career_dt2ir h4{
+text-align:center;  
+ }
+.career_dt2ir{
+margin-top:15px; 
+ }
+.serv_pg1 h4{
+text-align:center;  
+ }
+.serv_pg2il h4{
+text-align:center;  
+ }
+.serv_pg2ir h4{
+text-align:center;  
+ }
+.serv_pg2ir{
+margin-top:15px; 
+ }
+.serv_pg4il h4{
+text-align:center; 
+ }
+.serv_pg4ir {
+margin-top:15px;
+ }
+.serv_pg4ir h4{
+text-align:center; 
+ }
+.price_1i {
+margin-top:8px;
+margin-bottom:8px; 
+ }
+ }
+
+
+@media (min-width:576px) and (max-width:767px) {
+.about_pg4iri1 {
+padding-top: 35%;
+}
+ }
+ 
+@media (min-width:768px) and (max-width:991px) {
+.about_pg4iri img{
+min-height:300px; 
+ }
+.spec_1lil span {
+width: 30px;
+height: 30px;
+line-height: 30px;
+font-size:14px!important;
+}
+.price_1i li{
+font-size:13px; 
+ }
+.price_1i .button_2{
+padding-left:15px;
+padding-right:15px;
+font-size:13px;
+ }
+ }
+
+@media (min-width:992px) and (max-width:1200px) {
+.about_pg4iri img{
+min-height:330px; 
+ }
+.spec_1lil span {
+width: 35px;
+height: 35px;
+line-height: 35px;
+font-size: 14px!important;
+}
+ }
+@media (min-width:1201px) and (max-width:1310px) {
+
+ }
+
+
+
